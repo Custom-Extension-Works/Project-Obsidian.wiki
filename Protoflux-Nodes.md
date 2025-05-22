@@ -83,3 +83,31 @@ JSON:
 - JsonTokenToArrayNode
 - JsonTokenToObjectNode
 - JsonToStringNode
+
+Math:
+- ADSR_Envelope
+- EulersTotientFunctionNode
+- FibonacciNode
+- FrequencyQuantize
+- IsPrimeNumberNode
+- MIDI_NoteFrequency
+
+Math/Constants:
+- EpsilonDouble
+- EpsilonFloat
+
+Math/Physics:
+- CentripetalForceCalculationNode
+- DragCalculationNode
+- KineticFrictionNode
+- RefractCalculationNode
+
+Math/Random:
+- RandomBool2
+- RandomBool3
+- RandomBool4
+- RandomCharacter
+- RandomDouble
+- RandomEulerAngles
+- RandomFloatQ
+- RandomInt2
