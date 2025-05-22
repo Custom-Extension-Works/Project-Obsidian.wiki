@@ -31,3 +31,16 @@ Audio:
 - StereoCombiner
 - Surround51_Combiner
 - TriangleGenerator
+
+Devices:
+- ImuDataNode
+- ViveTrackerBattery
+
+Devices/MIDI:
+- MIDI_CC_Event
+- MIDI_ChannelAftertouchEvent
+- MIDI_NoteEvents
+- MIDI_PitchWheelEvent
+- MIDI_PolyphonicAftertouchEvent
+- MIDI_ProgramEvent
+- MIDI_SystemRealtimeEvents
