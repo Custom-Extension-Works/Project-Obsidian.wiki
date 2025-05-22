@@ -18,7 +18,7 @@
 - StereoCombiner
 - Surround51_Combiner
 
-## Audio/Effects
+### Audio/Effects
 - Delay
 - OneSampleDelay
 - PhaseModulatorNode
@@ -26,13 +26,13 @@
 - RingModulatorNode
 - SineShapedRingModulatorNode
 
-## Audio/Filters
+### Audio/Filters
 - BandPassFilterNode
 - ButterworthFilterNode
 - EMA_IIR_SmoothSignalNode
 - FIR_Filter
 
-## Audio/Generators
+### Audio/Generators
 - SawtoothGenerator
 - SineGenerator
 - SquareGenerator
