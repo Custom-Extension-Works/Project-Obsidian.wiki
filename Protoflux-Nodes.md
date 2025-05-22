@@ -10,8 +10,6 @@
 - AudioSourceInfo
 - AudioSubtractor
 - ChannelSplitter
-- IsPaused
-- IsStopped
 - LevelMonitor
 - QuadCombiner
 - Speaker
@@ -38,11 +36,14 @@
 - SquareGenerator
 - TriangleGenerator
 
+## Avatar
+- AvatarRootSlot
+
 ## Devices
 - ImuDataNode
 - ViveTrackerBattery
 
-## Devices/MIDI
+### Devices/MIDI
 - MIDI_CC_Event
 - MIDI_ChannelAftertouchEvent
 - MIDI_NoteEvents
@@ -55,9 +56,6 @@
 - AsyncWait
 - AsyncWhileWithIteration
 - WhileWithIteration
-
-## Flow/Time
-- Local Stopwatch
 
 ## Interaction
 - FindGrabbableFromSlot
@@ -98,17 +96,17 @@
 - IsPrimeNumberNode
 - MIDI_NoteFrequency
 
-## Math/Constants
+### Math/Constants
 - EpsilonDouble
 - EpsilonFloat
 
-## Math/Physics
+### Math/Physics
 - CentripetalForceCalculationNode
 - DragCalculationNode
 - KineticFrictionNode
 - RefractCalculationNode
 
-## Math/Random
+### Math/Random
 - RandomBool2
 - RandomBool3
 - RandomBool4
@@ -118,8 +116,12 @@
 - RandomFloatQ
 - RandomInt2
 
-## Networking
+## Network
 - AsyncHttpRequestNode
+
+## Playback
+- IsPaused
+- IsStopped
 
 ## Strings
 - CountSubstring
@@ -134,16 +136,16 @@
 - HMAC
 - ReplaceIndexRangeNode
 
+## Time
+- Local Stopwatch
+
 ## Users
 - UserFromUserRef
 
-## Users/Avatar
-- AvatarRootSlot
-
-## Users/Status
+### Users/Status
 - IsUserEyeTracking
 - IsUserInNoclipNode
 - IsUserInSeatedMode
 
-## Utility
+## Utility/WriteToLog
 - WriteToLogNode
