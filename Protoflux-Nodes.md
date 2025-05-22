@@ -16,7 +16,7 @@
 - StereoCombiner
 - Surround51_Combiner
 
-### Audio/Effects
+### Effects
 - Delay
 - OneSampleDelay
 - PhaseModulatorNode
@@ -24,13 +24,13 @@
 - RingModulatorNode
 - SineShapedRingModulatorNode
 
-### Audio/Filters
+### Filters
 - BandPassFilterNode
 - ButterworthFilterNode
 - EMA_IIR_SmoothSignalNode
 - FIR_Filter
 
-### Audio/Generators
+### Generators
 - SawtoothGenerator
 - SineGenerator
 - SquareGenerator
@@ -43,7 +43,7 @@
 - ImuDataNode
 - ViveTrackerBattery
 
-### Devices/MIDI
+### MIDI
 - MIDI_CC_Event
 - MIDI_ChannelAftertouchEvent
 - MIDI_NoteEvents
@@ -96,17 +96,17 @@
 - IsPrimeNumberNode
 - MIDI_NoteFrequency
 
-### Math/Constants
+### Constants
 - EpsilonDouble
 - EpsilonFloat
 
-### Math/Physics
+### Physics
 - CentripetalForceCalculationNode
 - DragCalculationNode
 - KineticFrictionNode
 - RefractCalculationNode
 
-### Math/Random
+### Random
 - RandomBool2
 - RandomBool3
 - RandomBool4
@@ -142,10 +142,12 @@
 ## Users
 - UserFromUserRef
 
-### Users/Status
+### Status
 - IsUserEyeTracking
 - IsUserInNoclipNode
 - IsUserInSeatedMode
 
-## Utility/WriteToLog
+## Utility
+
+### WriteToLog
 - WriteToLogNode
