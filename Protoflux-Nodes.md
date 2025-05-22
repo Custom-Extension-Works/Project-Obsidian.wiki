@@ -129,7 +129,7 @@ Strings:
 - ReplaceIndexRangeNode
 
 Users:
-- UserFromuserRef
+- UserFromUserRef
 
 Users/Avatar:
 - AvatarRootSlot
