@@ -1,9 +1,9 @@
-## Actions:
+## Actions
 - TweenPosition
 - TweenRotation
 - TweenScale
 
-## Audio:
+## Audio
 - AudioAdder
 - AudioClamp
 - AudioMultiply
@@ -32,11 +32,11 @@
 - Surround51_Combiner
 - TriangleGenerator
 
-## Devices:
+## Devices
 - ImuDataNode
 - ViveTrackerBattery
 
-## Devices/MIDI:
+## Devices/MIDI
 - MIDI_CC_Event
 - MIDI_ChannelAftertouchEvent
 - MIDI_NoteEvents
@@ -45,18 +45,18 @@
 - MIDI_ProgramEvent
 - MIDI_SystemRealtimeEvents
 
-## Flow:
+## Flow
 - AsyncWait
 - AsyncWhileWithIteration
 - WhileWithIteration
 
-## Flow/Time:
+## Flow/Time
 - Local Stopwatch
 
-## Interaction:
+## Interaction
 - FindGrabbableFromSlot
 
-## JSON:
+## JSON
 - JsonAddObjectToObjectNode
 - JsonAddValueToObjectNode
 - JsonAppendObjectToArrayNode
@@ -84,7 +84,7 @@
 - JsonTokenToObjectNode
 - JsonToStringNode
 
-## Math:
+## Math
 - ADSR_Envelope
 - EulersTotientFunctionNode
 - FibonacciNode
@@ -92,17 +92,17 @@
 - IsPrimeNumberNode
 - MIDI_NoteFrequency
 
-## Math/Constants:
+## Math/Constants
 - EpsilonDouble
 - EpsilonFloat
 
-## Math/Physics:
+## Math/Physics
 - CentripetalForceCalculationNode
 - DragCalculationNode
 - KineticFrictionNode
 - RefractCalculationNode
 
-## Math/Random:
+## Math/Random
 - RandomBool2
 - RandomBool3
 - RandomBool4
@@ -112,10 +112,10 @@
 - RandomFloatQ
 - RandomInt2
 
-## Networking:
+## Networking
 - AsyncHttpRequestNode
 
-## Strings:
+## Strings
 - CountSubstring
 - DecodeBase64Node
 - DecodeMorseNode
@@ -128,16 +128,16 @@
 - HMAC
 - ReplaceIndexRangeNode
 
-## Users:
+## Users
 - UserFromUserRef
 
-## Users/Avatar:
+## Users/Avatar
 - AvatarRootSlot
 
-## Users/Status:
+## Users/Status
 - IsUserEyeTracking
 - IsUserInNoclipNode
 - IsUserInSeatedMode
 
-## Utility:
+## Utility
 - WriteToLogNode
