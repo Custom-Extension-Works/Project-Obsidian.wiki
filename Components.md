@@ -1,37 +1,47 @@
-## Assets/Procedural Meshes
+## Assets
+
+### Assets/Procedural Meshes
 - MengerSponge
 - PlanetMesh
 - SierpinskiPyramidMesh
 
-## Audio/Effects
+## Audio
+
+### Audio/Effects
 - PhaseModulator
 - RingModulator
 - SineShapedRingModulator
 
-## Audio/Filters
+### Audio/Filters
 - BandPassFilter
 - ButterworthFilter
 - EMA_IIR_SmoothSignal
 
-## Common UI/Button Interactions
+## Common UI
+
+### Common UI/Button Interactions
 - ButtonAttachComponent
 
 ## Devices
 - ImuInfo
 
-## Devices/MIDI
+### Devices/MIDI
 - MIDI_CC_Value
 - MIDI_InputDevice
 - MIDI_PitchWheel_Value
 
-## Radiant UI/Data Feeds/Feeds
+## Radiant UI
+
+### Radiant UI/Data Feeds/Feeds
 - ComponentsDataFeed
 
-## Radiant UI/Data Feeds/Interfaces
+### Radiant UI/Data Feeds/Interfaces
 - ComponentDataItemInterface
 - TypeItemInterface
 
-## Transform/Drivers
+## Transform
+
+### Transform/Drivers
 - MultiValueArithmeticDriver
 
 ## Utility
