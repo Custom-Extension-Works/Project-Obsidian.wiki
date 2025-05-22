@@ -111,3 +111,33 @@ Math/Random:
 - RandomEulerAngles
 - RandomFloatQ
 - RandomInt2
+
+Networking:
+- AsyncHttpRequestNode
+
+Strings:
+- CountSubstring
+- DecodeBase64Node
+- DecodeMorseNode
+- EncodeBase64Node
+- EncodeMD5
+- EncodeMorse
+- EncodeSHA256
+- HammingDistanceNode
+- HammingDistanceNonNullableNode
+- HMAC
+- ReplaceIndexRangeNode
+
+Users:
+- UserFromuserRef
+
+Users/Avatar:
+- AvatarRootSlot
+
+Users/Status:
+- IsUserEyeTracking
+- IsUserInNoclipNode
+- IsUserInSeatedMode
+
+Utility:
+- WriteToLogNode
