@@ -1,1 +1,0 @@
-Obsidian has quite a few nodes which can do real-time processing of audio. They do this by taking in a reference to a IWorldAudioDataSource and then processing it internally before outputting a new one which you can plug into anything else.
