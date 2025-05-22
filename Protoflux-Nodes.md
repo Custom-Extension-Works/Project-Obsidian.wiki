@@ -1,0 +1,33 @@
+Actions:
+- TweenPosition
+- TweenRotation
+- TweenScale
+
+Audio:
+- AudioAdder
+- AudioClamp
+- AudioMultiply
+- AudioSourceInfo
+- AudioSubtractor
+- BandPassFilterNode
+- ButterworthFilterNode
+- ChannelSplitter
+- Delay
+- EMA_IIR_SmoothSignalNode
+- FIR_Filter
+- IsPaused
+- IsStopped
+- LevelMonitor
+- OneSampleDelay
+- PhaseModulatorNode
+- QuadCombiner
+- Reverb
+- RingModulatorNode
+- SawtoothGenerator
+- SineGenerator
+- SineShapedRingModulatorNode
+- Speaker
+- SquareGenerator
+- StereoCombiner
+- Surround51_Combiner
+- TriangleGenerator
