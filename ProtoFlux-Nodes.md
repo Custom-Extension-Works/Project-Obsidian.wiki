@@ -17,7 +17,7 @@
 - Surround51_Combiner
 
 ### Effects
-- Delay
+- AudioDelay
 - OneSampleDelay
 - PhaseModulatorNode
 - Reverb
