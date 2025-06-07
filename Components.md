@@ -2,6 +2,8 @@
 
 ### Procedural Meshes
 - MengerSponge
+- MetaballMesh
+- MetaballPoint
 - PlanetMesh
 - SierpinskiPyramidMesh
 
