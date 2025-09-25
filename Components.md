@@ -1,6 +1,7 @@
 ## Assets
 
 ### Procedural Meshes
+- EditableMesh
 - MengerSponge
 - MetaballMesh
 - MetaballPoint
@@ -43,6 +44,9 @@
 - ComponentDataItemInterface
 - TypeItemInterface
 
+## Tools
+- MeshEditTool
+
 ## Transform
 
 ### Drivers
@@ -50,6 +54,7 @@
 
 ## Utility
 - BoundingBoxUserTracker
+- EditableMeshControlPoint
 - IsValidGenericTypeDriver
 - StringToTypeDriver
 
