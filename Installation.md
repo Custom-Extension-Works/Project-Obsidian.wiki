@@ -7,3 +7,5 @@
 3. Add the `-LoadAssembly` launch argument followed by the plugin's file path: `-LoadAssembly Libraries/Project-Obsidian.dll`.
 
 Upon doing this, start Resonite. Navigate to the Obsidian category in your dash settings and ensure the Plugin Loaded setting is True. For further details, refer to your logs.
+
+(Note: if you host sessions with this, others will not be able to connect unless they also have the plugin. Check the Obsidian dash settings for the toggle which lets you turn off the plugin so you can host vanilla sessions again.)
